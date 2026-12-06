@@ -1,0 +1,1663 @@
+[
+  {
+    "domain": "accton.com",
+    "name": "智邦",
+    "industry": "電腦與網通",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "computers-networking"
+    ],
+    "observed_at": "2026-11-29T00:25:53.204Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "advantech.com",
+    "name": "研華",
+    "industry": "電腦與網通",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "computers-networking"
+    ],
+    "observed_at": "2026-11-29T00:39:42.996Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": true,
+    "has_structured_data": true,
+    "schema_types": [
+      "BreadcrumbList",
+      "Organization",
+      "WebSite"
+    ],
+    "has_same_as": true
+  },
+  {
+    "domain": "aseglobal.com",
+    "name": "日月光投控",
+    "industry": "半導體",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "semiconductor"
+    ],
+    "observed_at": "2026-11-29T00:47:44.220Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "asus.com",
+    "name": "華碩",
+    "industry": "電腦與網通",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "computers-networking"
+    ],
+    "observed_at": "2026-11-29T00:29:17.226Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": true,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "avc.co",
+    "name": "奇鋐",
+    "industry": "電子零組件與設備",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "electronic-components"
+    ],
+    "observed_at": "2026-11-29T00:24:26.586Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "bizlinktech.com",
+    "name": "貿聯-KY",
+    "industry": "電子零組件與設備",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "electronic-components"
+    ],
+    "observed_at": "2026-11-29T00:41:56.066Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": true,
+    "schema_types": [
+      "Organization"
+    ],
+    "has_same_as": true
+  },
+  {
+    "domain": "cathayholdings.com",
+    "name": "國泰金",
+    "industry": "金融",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "financial-services"
+    ],
+    "observed_at": "2026-11-29T00:23:14.432Z",
+    "robots_status": "unreadable",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "unknown",
+      "Bingbot": "unknown",
+      "OAI-SearchBot": "unknown",
+      "ChatGPT-User": "unknown",
+      "PerplexityBot": "unknown",
+      "Claude-SearchBot": "unknown",
+      "GPTBot": "unknown",
+      "ClaudeBot": "unknown",
+      "Google-Extended": "unknown",
+      "CCBot": "unknown"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "chromaate.com",
+    "name": "致茂",
+    "industry": "電子零組件與設備",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "electronic-components"
+    ],
+    "observed_at": "2026-11-29T00:49:45.418Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": true,
+    "schema_types": [
+      "Organization"
+    ],
+    "has_same_as": true
+  },
+  {
+    "domain": "cht.com.tw",
+    "name": "中華電",
+    "industry": "電信",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "telecom"
+    ],
+    "observed_at": "2026-11-29T00:50:05.302Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "corp.taiwanmobile.com",
+    "name": "台灣大",
+    "industry": "電信",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "telecom"
+    ],
+    "observed_at": "2026-11-29T00:43:22.953Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "corporate.fetnet.net",
+    "name": "遠傳",
+    "industry": "電信",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "telecom"
+    ],
+    "observed_at": "2026-11-29T00:42:51.635Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "ctbcholding.com",
+    "name": "中信金",
+    "industry": "金融",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "financial-services"
+    ],
+    "observed_at": "2026-11-29T00:48:14.720Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "deltaww.com",
+    "name": "台達電",
+    "industry": "電子零組件與設備",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "electronic-components"
+    ],
+    "observed_at": "2026-11-29T00:19:44.701Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "emctw.com",
+    "name": "台光電",
+    "industry": "電子零組件與設備",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "electronic-components"
+    ],
+    "observed_at": "2026-11-29T00:21:05.481Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "esunfhc.com",
+    "name": "玉山金",
+    "industry": "金融",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "financial-services"
+    ],
+    "observed_at": "2026-11-29T00:49:04.211Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "evergreen-marine.com",
+    "name": "長榮",
+    "industry": "傳產與生技",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "traditional-industry-biotech"
+    ],
+    "observed_at": "2026-11-29T00:41:23.114Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "blocked",
+      "ChatGPT-User": "blocked",
+      "PerplexityBot": "blocked",
+      "Claude-SearchBot": "blocked",
+      "GPTBot": "blocked",
+      "ClaudeBot": "blocked",
+      "Google-Extended": "blocked",
+      "CCBot": "blocked"
+    },
+    "search_bots_blocked": [
+      "OAI-SearchBot",
+      "ChatGPT-User",
+      "PerplexityBot",
+      "Claude-SearchBot"
+    ],
+    "training_bots_blocked": [
+      "GPTBot",
+      "ClaudeBot",
+      "Google-Extended",
+      "CCBot"
+    ],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "firstholding.com.tw",
+    "name": "第一金",
+    "industry": "金融",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "financial-services"
+    ],
+    "observed_at": "2026-11-29T00:36:58.135Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "fpcc.com.tw",
+    "name": "台塑化",
+    "industry": "傳產與生技",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "traditional-industry-biotech"
+    ],
+    "observed_at": "2026-11-29T00:44:07.236Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "fubon.com",
+    "name": "富邦金",
+    "industry": "金融",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "financial-services"
+    ],
+    "observed_at": "2026-11-29T00:21:28.197Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "gce.com.tw",
+    "name": "金像電",
+    "industry": "電子零組件與設備",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "electronic-components"
+    ],
+    "observed_at": "2026-11-29T00:39:18.331Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "guc-asic.com",
+    "name": "創意",
+    "industry": "半導體",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "semiconductor"
+    ],
+    "observed_at": "2026-11-29T00:31:24.192Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "hnfhc.com.tw",
+    "name": "華南金",
+    "industry": "金融",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "financial-services"
+    ],
+    "observed_at": "2026-11-29T00:38:00.044Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "honhai.com",
+    "name": "鴻海",
+    "industry": "電腦與網通",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "computers-networking"
+    ],
+    "observed_at": "2026-11-29T00:19:17.516Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "honprec.com",
+    "name": "鴻勁",
+    "industry": "半導體",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "semiconductor"
+    ],
+    "observed_at": "2026-11-29T00:42:24.499Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": true,
+    "schema_types": [
+      "BreadcrumbList"
+    ],
+    "has_same_as": false
+  },
+  {
+    "domain": "jentech.com.tw",
+    "name": "健策",
+    "industry": "電子零組件與設備",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "electronic-components"
+    ],
+    "observed_at": "2026-11-29T00:35:09.610Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": true,
+    "has_structured_data": true,
+    "schema_types": [
+      "WebSite",
+      "LocalBusiness"
+    ],
+    "has_same_as": false
+  },
+  {
+    "domain": "kgi.com",
+    "name": "凱基金",
+    "industry": "金融",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "financial-services"
+    ],
+    "observed_at": "2026-11-29T00:50:26.050Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "kingslide.com",
+    "name": "川湖",
+    "industry": "電子零組件與設備",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "electronic-components"
+    ],
+    "observed_at": "2026-11-29T00:35:39.349Z",
+    "robots_status": "found",
+    "fetch_method": "rendered_proxy",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "kyec.com.tw",
+    "name": "京元電子",
+    "industry": "半導體",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "semiconductor"
+    ],
+    "observed_at": "2026-11-29T00:40:58.664Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "largan.com.tw",
+    "name": "大立光",
+    "industry": "電子零組件與設備",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "electronic-components"
+    ],
+    "observed_at": "2026-11-29T00:36:33.269Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "liteon.com",
+    "name": "光寶科",
+    "industry": "電腦與網通",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "computers-networking"
+    ],
+    "observed_at": "2026-11-29T00:37:25.532Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": true,
+    "schema_types": [
+      "Corporation"
+    ],
+    "has_same_as": true
+  },
+  {
+    "domain": "mediatek.tw",
+    "name": "聯發科",
+    "industry": "半導體",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "semiconductor"
+    ],
+    "observed_at": "2026-11-29T00:18:52.014Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": true,
+    "schema_types": [
+      "Organization",
+      "WebPage"
+    ],
+    "has_same_as": true
+  },
+  {
+    "domain": "megaholdings.com.tw",
+    "name": "兆豐金",
+    "industry": "金融",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "financial-services"
+    ],
+    "observed_at": "2026-11-29T00:28:45.723Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "nanya.com",
+    "name": "南亞科",
+    "industry": "半導體",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "semiconductor"
+    ],
+    "observed_at": "2026-11-29T00:32:43.621Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "nanyapcb.com.tw",
+    "name": "南電",
+    "industry": "電子零組件與設備",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "electronic-components"
+    ],
+    "observed_at": "2026-11-29T00:52:33.439Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "npc.com.tw",
+    "name": "南亞",
+    "industry": "傳產與生技",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "traditional-industry-biotech"
+    ],
+    "observed_at": "2026-11-29T00:20:32.968Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "pharmaessentia.com",
+    "name": "藥華藥",
+    "industry": "傳產與生技",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "traditional-industry-biotech"
+    ],
+    "observed_at": "2026-11-29T00:51:45.082Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": true,
+    "schema_types": [
+      "Organization"
+    ],
+    "has_same_as": true
+  },
+  {
+    "domain": "quantatw.com",
+    "name": "廣達",
+    "industry": "電腦與網通",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "computers-networking"
+    ],
+    "observed_at": "2026-11-29T00:24:58.520Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "sinopac.com",
+    "name": "永豐金",
+    "industry": "金融",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "financial-services"
+    ],
+    "observed_at": "2026-11-29T00:30:52.235Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "tcfhc.com.tw",
+    "name": "合庫金",
+    "industry": "金融",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "financial-services"
+    ],
+    "observed_at": "2026-11-29T00:52:10.307Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "tsholdings.com.tw",
+    "name": "台新新光金",
+    "industry": "金融",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "financial-services"
+    ],
+    "observed_at": "2026-11-29T00:24:00.753Z",
+    "robots_status": "not_found",
+    "fetch_method": "none",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "tsmc.com",
+    "name": "台積電",
+    "industry": "半導體",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "semiconductor"
+    ],
+    "observed_at": "2026-11-29T00:18:24.758Z",
+    "robots_status": "found",
+    "fetch_method": "rendered_proxy",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": true,
+    "schema_types": [
+      "Organization"
+    ],
+    "has_same_as": false
+  },
+  {
+    "domain": "umc.com",
+    "name": "聯電",
+    "industry": "半導體",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "semiconductor"
+    ],
+    "observed_at": "2026-11-29T00:48:34.080Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "uni-president.com.tw",
+    "name": "統一",
+    "industry": "傳產與生技",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "traditional-industry-biotech"
+    ],
+    "observed_at": "2026-11-29T00:38:25.418Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "blocked",
+      "Bingbot": "blocked",
+      "OAI-SearchBot": "blocked",
+      "ChatGPT-User": "blocked",
+      "PerplexityBot": "blocked",
+      "Claude-SearchBot": "blocked",
+      "GPTBot": "blocked",
+      "ClaudeBot": "blocked",
+      "Google-Extended": "blocked",
+      "CCBot": "blocked"
+    },
+    "search_bots_blocked": [
+      "Googlebot",
+      "Bingbot",
+      "OAI-SearchBot",
+      "ChatGPT-User",
+      "PerplexityBot",
+      "Claude-SearchBot"
+    ],
+    "training_bots_blocked": [
+      "GPTBot",
+      "ClaudeBot",
+      "Google-Extended",
+      "CCBot"
+    ],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "unimicron.com",
+    "name": "欣興",
+    "industry": "電子零組件與設備",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "electronic-components"
+    ],
+    "observed_at": "2026-11-29T00:22:27.919Z",
+    "robots_status": "found",
+    "fetch_method": "rendered_proxy",
+    "crawlers": {
+      "Googlebot": "blocked",
+      "Bingbot": "blocked",
+      "OAI-SearchBot": "blocked",
+      "ChatGPT-User": "blocked",
+      "PerplexityBot": "blocked",
+      "Claude-SearchBot": "blocked",
+      "GPTBot": "blocked",
+      "ClaudeBot": "blocked",
+      "Google-Extended": "blocked",
+      "CCBot": "blocked"
+    },
+    "search_bots_blocked": [
+      "Googlebot",
+      "Bingbot",
+      "OAI-SearchBot",
+      "ChatGPT-User",
+      "PerplexityBot",
+      "Claude-SearchBot"
+    ],
+    "training_bots_blocked": [
+      "GPTBot",
+      "ClaudeBot",
+      "Google-Extended",
+      "CCBot"
+    ],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "winbond.com",
+    "name": "華邦電",
+    "industry": "半導體",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "semiconductor"
+    ],
+    "observed_at": "2026-11-29T00:36:07.548Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "wistron.com",
+    "name": "緯創",
+    "industry": "電腦與網通",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "computers-networking"
+    ],
+    "observed_at": "2026-11-29T00:34:09.576Z",
+    "robots_status": "found",
+    "fetch_method": "rendered_proxy",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": false,
+    "has_structured_data": true,
+    "schema_types": [
+      "Organization"
+    ],
+    "has_same_as": true
+  },
+  {
+    "domain": "wiwynn.com",
+    "name": "緯穎",
+    "industry": "電腦與網通",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "computers-networking"
+    ],
+    "observed_at": "2026-11-29T00:33:15.176Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": true,
+    "has_llms_txt": true,
+    "has_structured_data": true,
+    "schema_types": [
+      "Organization",
+      "WebSite"
+    ],
+    "has_same_as": true
+  },
+  {
+    "domain": "yageogroup.com",
+    "name": "國巨",
+    "industry": "電子零組件與設備",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "electronic-components"
+    ],
+    "observed_at": "2026-11-29T00:27:03.334Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "yuanta.com",
+    "name": "元大金",
+    "industry": "金融",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "financial-services"
+    ],
+    "observed_at": "2026-11-29T00:25:28.322Z",
+    "robots_status": "found",
+    "fetch_method": "direct",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  },
+  {
+    "domain": "zdtco.com",
+    "name": "臻鼎-KY",
+    "industry": "電子零組件與設備",
+    "tags": [
+      "tw50",
+      "taiwan",
+      "electronic-components"
+    ],
+    "observed_at": "2026-11-29T00:50:46.933Z",
+    "robots_status": "found",
+    "fetch_method": "rendered_proxy",
+    "crawlers": {
+      "Googlebot": "allowed",
+      "Bingbot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ChatGPT-User": "allowed",
+      "PerplexityBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "GPTBot": "allowed",
+      "ClaudeBot": "allowed",
+      "Google-Extended": "allowed",
+      "CCBot": "allowed"
+    },
+    "search_bots_blocked": [],
+    "training_bots_blocked": [],
+    "has_sitemap": false,
+    "has_llms_txt": false,
+    "has_structured_data": false,
+    "schema_types": [],
+    "has_same_as": false
+  }
+]

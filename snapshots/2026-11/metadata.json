@@ -1,0 +1,92 @@
+{
+  "dataset": "AI Search Observatory — Taiwan 50",
+  "release": "v2026.11",
+  "edition": "2026-11",
+  "collection_standard": "v1.0",
+  "generated_at": "2026-12-06T03:39:14.525Z",
+  "observed_from": "2026-11-29T00:18:24.758Z",
+  "observed_to": "2026-11-29T00:52:33.439Z",
+  "record_count": 50,
+  "population": "Taiwan 50 Index constituents (corporate websites)",
+  "fields": [
+    "domain",
+    "name",
+    "industry",
+    "tags",
+    "observed_at",
+    "robots_status",
+    "fetch_method",
+    "crawlers",
+    "search_bots_blocked",
+    "training_bots_blocked",
+    "has_sitemap",
+    "has_llms_txt",
+    "has_structured_data",
+    "schema_types",
+    "has_same_as"
+  ],
+  "crawlers": [
+    {
+      "token": "Googlebot",
+      "purpose": "search"
+    },
+    {
+      "token": "Bingbot",
+      "purpose": "search"
+    },
+    {
+      "token": "OAI-SearchBot",
+      "purpose": "search"
+    },
+    {
+      "token": "ChatGPT-User",
+      "purpose": "search"
+    },
+    {
+      "token": "PerplexityBot",
+      "purpose": "search"
+    },
+    {
+      "token": "Claude-SearchBot",
+      "purpose": "search"
+    },
+    {
+      "token": "GPTBot",
+      "purpose": "training"
+    },
+    {
+      "token": "ClaudeBot",
+      "purpose": "training"
+    },
+    {
+      "token": "Google-Extended",
+      "purpose": "training"
+    },
+    {
+      "token": "CCBot",
+      "purpose": "training"
+    }
+  ],
+  "summary": {
+    "robots_status": {
+      "found": 33,
+      "not_found": 16,
+      "unreadable": 1
+    },
+    "fetch_method": {
+      "direct": 28,
+      "rendered_proxy": 5,
+      "none": 17
+    },
+    "sites_blocking_any_search_bot": 3,
+    "sites_blocking_any_training_bot": 3,
+    "has_sitemap": 22,
+    "has_llms_txt": 4,
+    "has_structured_data": 11,
+    "has_same_as": 8
+  },
+  "license": "CC-BY-4.0",
+  "repository": "https://github.com/lens-matrix/ai-search-observatory",
+  "homepage": "https://www.lens-matrix.com/data",
+  "contact": "george@lens-matrix.com"
+}

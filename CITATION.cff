@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "AI Search Observatory — Taiwan 50"
+abstract: >-
+  Monthly observations of how the corporate websites of Taiwan 50 Index
+  constituents treat AI search and AI training crawlers in robots.txt,
+  plus sitemap and structured-data basics.
+authors:
+  - name: "Lens Matrix"
+    website: "https://www.lens-matrix.com"
+  - family-names: "Lee"
+    given-names: "George"
+    affiliation: "Lens Matrix"
+version: "v2026.11"
+date-released: 2026-12-06
+license: CC-BY-4.0
+repository-code: "https://github.com/lens-matrix/ai-search-observatory"
+url: "https://www.lens-matrix.com/data"
