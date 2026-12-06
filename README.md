@@ -6,14 +6,14 @@ An open observatory tracking how benchmark corporate websites configure AI searc
 
 It contains only independently verifiable public technical facts — **no scores, no rankings, and zero private user evaluations from Lens Matrix**. Researchers, journalists, and practitioners are welcome to reuse this dataset directly to save crawling and data-cleaning effort.
 
-- **Latest release**: `v2026.12` (Observed: 2026-11-29 – 2026-12-06, 150 corporate websites — Taiwan 50 & Nasdaq-100 Index constituents (corporate websites))
+- **Latest release**: `v2026.12.1` (Observed: 2026-11-29 – 2026-12-06, 150 corporate websites — Taiwan 50 & Nasdaq-100 Index constituents (corporate websites))
 - **Collection standard**: `v1.1` (13 crawlers)
 - **Interactive web view & free check**: https://www.lens-matrix.com/data
 - **License**: [CC BY 4.0](LICENSE)
 
 ---
 
-## This Release at a Glance (`v2026.12`)
+## This Release at a Glance (`v2026.12.1`)
 
 | Metric | Sites |
 | --- | ---: |
@@ -22,7 +22,8 @@ It contains only independently verifiable public technical facts — **no scores
 | `robots.txt` unreadable (`unreadable`) | 2 |
 | Blocks ≥1 AI search crawler | 4 |
 | Blocks ≥1 AI training crawler | 11 |
-| Has XML sitemap | 103 |
+| Has readable XML sitemap (`found`) | 103 |
+| XML sitemap unreadable (`unreadable`, blocked probe) | 18 |
 | Has `/llms.txt` | 28 |
 | Has homepage structured data (`Schema.org`) | 72 |
 | Declares `sameAs` entity links | 51 |
@@ -42,7 +43,7 @@ This observatory follows a dual-track update model:
 
 ```text
 snapshots/
-  2026-12/          Frozen release (never modified retroactively)
+  2026-12.1/          Frozen release (never modified retroactively)
     sites.csv
     sites.json
     metadata.json
@@ -73,6 +74,7 @@ snapshots/
 | `search_bots_blocked` | string[] | Search / live-retrieval crawlers blocked by `robots.txt`. |
 | `training_bots_blocked` | string[] | Model-training crawlers blocked by `robots.txt`. |
 | `has_sitemap` | boolean | Whether a readable XML sitemap was found. |
+| `sitemap_status` | enum | `found` / `not_found` / `unreadable` (`unreadable` means probe was blocked, not that sitemap is missing). |
 | `has_llms_txt` | boolean | Whether `/llms.txt` exists at the root (recorded neutrally; not a quality signal). |
 | `has_structured_data` | boolean | Whether homepage raw HTML contains Schema.org JSON-LD or Microdata. |
 | `schema_types` | string[] | Schema.org types declared on the homepage. |
@@ -119,6 +121,6 @@ If your company is listed and you believe a record is inaccurate, or you have up
 
 Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Free to share, adapt, and use commercially with attribution:
 
-> Lens Matrix (2026). *AI Search Observatory*, v2026.12. https://github.com/lens-matrix/ai-search-observatory
+> Lens Matrix (2026). *AI Search Observatory*, v2026.12.1. https://github.com/lens-matrix/ai-search-observatory
 
 Machine-readable citation metadata: [CITATION.cff](CITATION.cff).

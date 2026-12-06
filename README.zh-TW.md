@@ -6,14 +6,14 @@
 
 本資料庫只收錄任何人都能從公開網頁自行驗證的客觀事實——**不含評分、不含排名，亦絕不包含任何用戶在 Lens Matrix 檢測工具上的私人檢測紀錄**。如果你也在研究 AI 搜尋、GEO 或企業網站技術架構，歡迎直接引用這份整理好的資料，省下自行開發爬蟲與清洗口徑的成本。
 
-- **最新版本**：`v2026.12`（觀測期間：2026-11-29 – 2026-12-06，共 150 家企業官網）
+- **最新版本**：`v2026.12.1`（觀測期間：2026-11-29 – 2026-12-06，共 150 家企業官網）
 - **採集標準**：`v1.1`（13 隻爬蟲）
 - **互動總覽與免費檢測**：https://www.lens-matrix.com/data
 - **授權條款**：[CC BY 4.0](LICENSE)
 
 ---
 
-## 本期概況（`v2026.12`）
+## 本期概況（`v2026.12.1`）
 
 | 項目 | 網站數 |
 | --- | ---: |
@@ -22,7 +22,8 @@
 | `robots.txt` 無法讀取（`unreadable`） | 2 |
 | 封鎖至少一隻搜尋／即時檢索類爬蟲 | 4 |
 | 封鎖至少一隻模型訓練類爬蟲 | 11 |
-| 有 XML 網站地圖（Sitemap） | 103 |
+| 有可讀取的 XML 網站地圖（`found`） | 103 |
+| 網站地圖無法讀取（`unreadable`，讀取被擋，不代表未設置） | 18 |
 | 有 `/llms.txt` | 28 |
 | 首頁有結構化資料（`Schema.org`） | 72 |
 | 宣告 `sameAs` 官方身分連結 | 51 |
@@ -42,7 +43,7 @@
 
 ```text
 snapshots/
-  2026-12/          本期固定歷史快照（發布後不事後修改）
+  2026-12.1/          本期固定歷史快照（發布後不事後修改）
     sites.csv
     sites.json
     metadata.json
@@ -73,6 +74,7 @@ snapshots/
 | `search_bots_blocked` | string[] | 被 `robots.txt` 封鎖的搜尋／即時檢索類爬蟲。 |
 | `training_bots_blocked` | string[] | 被 `robots.txt` 封鎖的模型訓練類爬蟲。 |
 | `has_sitemap` | boolean | 是否找到可讀取的 XML 網站地圖。 |
+| `sitemap_status` | enum | 網站地圖狀態：`found`（已取得）／`not_found`（未設置）／`unreadable`（讀取被擋，不代表未設置）。 |
 | `has_llms_txt` | boolean | 網站根目錄是否有 `/llms.txt`（僅中性記錄存在與否，不代表優劣）。 |
 | `has_structured_data` | boolean | 首頁原始 HTML 是否含 `Schema.org`（JSON-LD 或 Microdata）。 |
 | `schema_types` | string[] | 首頁宣告的 `Schema.org` 類型清單。 |
@@ -119,6 +121,6 @@ snapshots/
 
 資料以 [創用 CC 姓名標示 4.0（CC BY 4.0）](LICENSE) 授權，可自由轉載、改作與商業利用，引用時請註明出處：
 
-> Lens Matrix (2026). *AI Search Observatory*, v2026.12. https://github.com/lens-matrix/ai-search-observatory
+> Lens Matrix (2026). *AI Search Observatory*, v2026.12.1. https://github.com/lens-matrix/ai-search-observatory
 
 機器可讀引用格式見 [CITATION.cff](CITATION.cff)。

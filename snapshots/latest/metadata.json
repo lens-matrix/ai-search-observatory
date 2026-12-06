@@ -1,9 +1,9 @@
 {
   "dataset": "AI Search Observatory",
-  "release": "v2026.12",
-  "edition": "2026-12",
+  "release": "v2026.12.1",
+  "edition": "2026-12.1",
   "collection_standard": "v1.1",
-  "generated_at": "2026-12-06T15:04:14.740Z",
+  "generated_at": "2026-12-06T15:38:48.548Z",
   "observed_from": "2026-11-29T00:18:24.758Z",
   "observed_to": "2026-12-06T14:31:34.392Z",
   "record_count": 150,
@@ -23,6 +23,7 @@
     "search_bots_blocked",
     "training_bots_blocked",
     "has_sitemap",
+    "sitemap_status",
     "has_llms_txt",
     "has_structured_data",
     "schema_types",
@@ -87,6 +88,11 @@
       "found": 124,
       "not_found": 24,
       "unreadable": 2
+    },
+    "sitemap_status": {
+      "found": 103,
+      "not_found": 29,
+      "unreadable": 18
     },
     "fetch_method": {
       "direct": 100,
