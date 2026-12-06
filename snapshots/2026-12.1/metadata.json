@@ -3,7 +3,7 @@
   "release": "v2026.12.1",
   "edition": "2026-12.1",
   "collection_standard": "v1.1",
-  "generated_at": "2026-12-06T15:38:48.548Z",
+  "generated_at": "2026-12-06T16:55:06.317Z",
   "observed_from": "2026-11-29T00:18:24.758Z",
   "observed_to": "2026-12-06T14:31:34.392Z",
   "record_count": 150,
@@ -107,6 +107,8 @@
     "has_same_as": 51
   },
   "license": "CC-BY-4.0",
+  "doi": "10.5281/zenodo.24895393",
+  "doi_url": "https://doi.org/10.5281/zenodo.24895393",
   "repository": "https://github.com/lens-matrix/ai-search-observatory",
   "homepage": "https://www.lens-matrix.com/data",
   "contact": "george@lens-matrix.com"

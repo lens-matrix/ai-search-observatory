@@ -1,5 +1,7 @@
 # AI 搜尋公開數據觀測站（AI Search Observatory）
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24895393.svg)](https://doi.org/10.5281/zenodo.24895393)
+
 [English](./README.md) | **繁體中文**
 
 長期追蹤各主題與國內外指標企業官網的公開技術設定：包含 `robots.txt` 對 AI 搜尋與 AI 模型訓練爬蟲的開放狀態、XML 網站地圖（Sitemap）、`llms.txt`，以及首頁結構化資料（`Schema.org`）。
@@ -9,6 +11,7 @@
 - **最新版本**：`v2026.12.1`（觀測期間：2026-11-29 – 2026-12-06，共 150 家企業官網）
 - **採集標準**：`v1.1`（13 隻爬蟲）
 - **互動總覽與免費檢測**：https://www.lens-matrix.com/data
+- **永久學術編號（DOI）**：[10.5281/zenodo.24895393](https://doi.org/10.5281/zenodo.24895393)
 - **授權條款**：[CC BY 4.0](LICENSE)
 
 ---
@@ -121,6 +124,6 @@ snapshots/
 
 資料以 [創用 CC 姓名標示 4.0（CC BY 4.0）](LICENSE) 授權，可自由轉載、改作與商業利用，引用時請註明出處：
 
-> Lens Matrix (2026). *AI Search Observatory*, v2026.12.1. https://github.com/lens-matrix/ai-search-observatory
+> Lens Matrix (2026). *AI Search Observatory*, v2026.12.1. https://doi.org/10.5281/zenodo.24895393 | https://github.com/lens-matrix/ai-search-observatory
 
 機器可讀引用格式見 [CITATION.cff](CITATION.cff)。

@@ -1,5 +1,7 @@
 # AI Search Observatory
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24895393.svg)](https://doi.org/10.5281/zenodo.24895393)
+
 **English** | [繁體中文](./README.zh-TW.md)
 
 An open observatory tracking how benchmark corporate websites configure AI search and AI training crawlers (`robots.txt`), XML sitemaps, `llms.txt`, and homepage structured data (`Schema.org`).
@@ -9,6 +11,7 @@ It contains only independently verifiable public technical facts — **no scores
 - **Latest release**: `v2026.12.1` (Observed: 2026-11-29 – 2026-12-06, 150 corporate websites — Taiwan 50 & Nasdaq-100 Index constituents (corporate websites))
 - **Collection standard**: `v1.1` (13 crawlers)
 - **Interactive web view & free check**: https://www.lens-matrix.com/data
+- **DOI (all versions)**: [10.5281/zenodo.24895393](https://doi.org/10.5281/zenodo.24895393)
 - **License**: [CC BY 4.0](LICENSE)
 
 ---
@@ -121,6 +124,6 @@ If your company is listed and you believe a record is inaccurate, or you have up
 
 Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Free to share, adapt, and use commercially with attribution:
 
-> Lens Matrix (2026). *AI Search Observatory*, v2026.12.1. https://github.com/lens-matrix/ai-search-observatory
+> Lens Matrix (2026). *AI Search Observatory*, v2026.12.1. https://doi.org/10.5281/zenodo.24895393 | https://github.com/lens-matrix/ai-search-observatory
 
 Machine-readable citation metadata: [CITATION.cff](CITATION.cff).

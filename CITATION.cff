@@ -13,6 +13,7 @@ authors:
     given-names: "George"
     affiliation: "Lens Matrix"
 version: "v2026.12.1"
+doi: "10.5281/zenodo.24895393"
 date-released: 2026-12-06
 license: CC-BY-4.0
 repository-code: "https://github.com/lens-matrix/ai-search-observatory"
