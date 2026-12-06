@@ -6,24 +6,26 @@ An open observatory tracking how benchmark corporate websites configure AI searc
 
 It contains only independently verifiable public technical facts — **no scores, no rankings, and zero private user evaluations from Lens Matrix**. Researchers, journalists, and practitioners are welcome to reuse this dataset directly to save crawling and data-cleaning effort.
 
-- **Latest release**: `v2026.11` (Observed: 2026-11-29, 50 corporate websites)
-- **Collection standard**: `v1.0`
+- **Latest release**: `v2026.12` (Observed: 2026-11-29 – 2026-12-06, 150 corporate websites — Taiwan 50 & Nasdaq-100 Index constituents (corporate websites))
+- **Collection standard**: `v1.1` (13 crawlers)
 - **Interactive web view & free check**: https://www.lens-matrix.com/data
 - **License**: [CC BY 4.0](LICENSE)
 
 ---
 
-## This Release at a Glance (`v2026.11`)
+## This Release at a Glance (`v2026.12`)
 
 | Metric | Sites |
 | --- | ---: |
-| `robots.txt` present (`found`) | 33 |
-| `robots.txt` absent (`not_found`, open default) | 16 |
-| `robots.txt` unreadable (`unreadable`) | 1 |
-| Blocks ≥1 AI search crawler | 3 |
-| Blocks ≥1 AI training crawler | 3 |
-| Has XML sitemap | 22 |
-| Has homepage structured data (`Schema.org`) | 11 |
+| `robots.txt` present (`found`) | 124 |
+| `robots.txt` absent (`not_found`, open default) | 24 |
+| `robots.txt` unreadable (`unreadable`) | 2 |
+| Blocks ≥1 AI search crawler | 4 |
+| Blocks ≥1 AI training crawler | 11 |
+| Has XML sitemap | 103 |
+| Has `/llms.txt` | 28 |
+| Has homepage structured data (`Schema.org`) | 72 |
+| Declares `sameAs` entity links | 51 |
 
 ---
 
@@ -40,7 +42,7 @@ This observatory follows a dual-track update model:
 
 ```text
 snapshots/
-  2026-11/          Frozen baseline release (never modified retroactively)
+  2026-12/          Frozen release (never modified retroactively)
     sites.csv
     sites.json
     metadata.json
@@ -58,9 +60,12 @@ snapshots/
 | Field | Type | Description |
 | --- | --- | --- |
 | `domain` | string | Primary key. Lowercased, stripped of `www.`, port, and path. |
-| `name` | string | Company name. |
-| `industry` | string | Industry classification. |
-| `tags` | string[] | Lowercase cohort, region, and industry tags (e.g., `tw50`, `taiwan`, `semiconductor`). |
+| `name` | string | Company name (Traditional Chinese or primary name). |
+| `name_en` | string | Official English company name. |
+| `ticker` | string | Stock ticker symbol (e.g., `2330.TW`, `NVDA`). |
+| `industry` | string | Industry classification (Traditional Chinese). |
+| `industry_en` | string | Industry classification (English). |
+| `tags` | string[] | Lowercase cohort, region, and industry tags (e.g., `tw50`, `nasdaq100`, `taiwan`, `us`, `semiconductor`). |
 | `observed_at` | string | Observation timestamp (ISO 8601, UTC). |
 | `robots_status` | enum | `found` / `not_found` / `unreadable` (see below). |
 | `fetch_method` | enum | How `robots.txt` was obtained: `direct`, `rendered_proxy`, or `none`. |
@@ -73,9 +78,9 @@ snapshots/
 | `schema_types` | string[] | Schema.org types declared on the homepage. |
 | `has_same_as` | boolean | Whether structured data includes `sameAs` entity links. |
 
-**Crawlers observed in `v1.0` (10 total)**:
+**Crawlers observed in `v1.1` (13 total)**:
 - Search & live retrieval (6): `Googlebot`, `Bingbot`, `OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`, `Claude-SearchBot`
-- Model training (4): `GPTBot`, `ClaudeBot`, `Google-Extended`, `CCBot`
+- Model training (7): `GPTBot`, `ClaudeBot`, `Google-Extended`, `CCBot`, `Meta-ExternalAgent`, `Applebot-Extended`, `Bytespider`
 
 ---
 
@@ -89,8 +94,8 @@ snapshots/
 
 ## Method, Versioning & Limitations
 
-- Each site's homepage and `/robots.txt` are read once per observation cycle using a consistent procedure. Verdicts reflect `robots.txt` directives only and do not infer firewall or server-side behavior.
-- **No retroactive backfill**: `v2026.11` uses collection standard `v1.0` (10 crawlers) and is frozen as captured. Starting with the next release (`v1.1`), three additional training crawlers (`Meta-ExternalAgent`, `Applebot-Extended`, `Bytespider`, 13 total) will be tracked; cross-release diffs compare only the shared crawler set.
+- Each site's homepage and `/robots.txt` are read once per observation cycle using a consistent procedure. Verdicts reflect `robots.txt` directives only and do not infer server-side access-control behavior.
+- **No retroactive backfill**: Historical releases (such as `v2026.11`, standard `v1.0` with 10 crawlers) are frozen as captured. Records captured under `v1.0` show `unknown` for the three `v1.1` training crawlers when `robots_status` is `found`, and `allowed` when `not_found`. Cross-release diffs compare only the shared crawler set.
 - Corporate websites are selected at the parent/corporate level rather than consumer storefronts or subsidiary product portals.
 
 ---
@@ -114,6 +119,6 @@ If your company is listed and you believe a record is inaccurate, or you have up
 
 Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Free to share, adapt, and use commercially with attribution:
 
-> Lens Matrix (2026). *AI Search Observatory*, v2026.11. https://github.com/lens-matrix/ai-search-observatory
+> Lens Matrix (2026). *AI Search Observatory*, v2026.12. https://github.com/lens-matrix/ai-search-observatory
 
 Machine-readable citation metadata: [CITATION.cff](CITATION.cff).

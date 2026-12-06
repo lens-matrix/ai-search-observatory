@@ -6,24 +6,26 @@
 
 本資料庫只收錄任何人都能從公開網頁自行驗證的客觀事實——**不含評分、不含排名，亦絕不包含任何用戶在 Lens Matrix 檢測工具上的私人檢測紀錄**。如果你也在研究 AI 搜尋、GEO 或企業網站技術架構，歡迎直接引用這份整理好的資料，省下自行開發爬蟲與清洗口徑的成本。
 
-- **最新版本**：`v2026.11`（觀測日期：2026-11-29，共 50 家企業官網）
-- **採集標準**：`v1.0`
+- **最新版本**：`v2026.12`（觀測期間：2026-11-29 – 2026-12-06，共 150 家企業官網）
+- **採集標準**：`v1.1`（13 隻爬蟲）
 - **互動總覽與免費檢測**：https://www.lens-matrix.com/data
 - **授權條款**：[CC BY 4.0](LICENSE)
 
 ---
 
-## 本期概況（`v2026.11`）
+## 本期概況（`v2026.12`）
 
 | 項目 | 網站數 |
 | --- | ---: |
-| `robots.txt` 存在（`found`） | 33 |
-| `robots.txt` 未設置（`not_found`，依標準預設開放） | 16 |
-| `robots.txt` 無法讀取（`unreadable`） | 1 |
-| 封鎖至少一隻搜尋／即時檢索類爬蟲 | 3 |
-| 封鎖至少一隻模型訓練類爬蟲 | 3 |
-| 有 XML 網站地圖（Sitemap） | 22 |
-| 首頁有結構化資料（`Schema.org`） | 11 |
+| `robots.txt` 存在（`found`） | 124 |
+| `robots.txt` 未設置（`not_found`，依標準預設開放） | 24 |
+| `robots.txt` 無法讀取（`unreadable`） | 2 |
+| 封鎖至少一隻搜尋／即時檢索類爬蟲 | 4 |
+| 封鎖至少一隻模型訓練類爬蟲 | 11 |
+| 有 XML 網站地圖（Sitemap） | 103 |
+| 有 `/llms.txt` | 28 |
+| 首頁有結構化資料（`Schema.org`） | 72 |
+| 宣告 `sameAs` 官方身分連結 | 51 |
 
 ---
 
@@ -40,7 +42,7 @@
 
 ```text
 snapshots/
-  2026-11/          本期固定歷史快照（發布後不事後修改）
+  2026-12/          本期固定歷史快照（發布後不事後修改）
     sites.csv
     sites.json
     metadata.json
@@ -59,8 +61,11 @@ snapshots/
 | --- | --- | --- |
 | `domain` | string | 主鍵。統一小寫，去除 `www.`、埠號與路徑。 |
 | `name` | string | 公司名稱。 |
-| `industry` | string | 產業分類。 |
-| `tags` | string[] | 小寫分類標籤（含組合、地區、產業，如 `tw50`、`taiwan`、`semiconductor`）。 |
+| `name_en` | string | 英文公司名稱。 |
+| `ticker` | string | 股票代碼（如 `2330.TW`、`NVDA`）。 |
+| `industry` | string | 產業分類（中文）。 |
+| `industry_en` | string | 產業分類（英文）。 |
+| `tags` | string[] | 小寫分類標籤（含組合、地區、產業，如 `tw50`、`nasdaq100`、`taiwan`、`us`、`semiconductor`）。 |
 | `observed_at` | string | 觀測時間（ISO 8601，UTC）。 |
 | `robots_status` | enum | `found` / `not_found` / `unreadable`（詳見下方說明）。 |
 | `fetch_method` | enum | 取得 `robots.txt` 的方式：`direct`（直接讀取）、`rendered_proxy`（經渲染代理讀取）或 `none`（未取得可解析內容）。 |
@@ -73,9 +78,9 @@ snapshots/
 | `schema_types` | string[] | 首頁宣告的 `Schema.org` 類型清單。 |
 | `has_same_as` | boolean | 結構化資料是否包含 `sameAs` 官方身分連結。 |
 
-**`v1.0` 觀測的 10 隻爬蟲**：
+**`v1.1` 觀測的 13 隻爬蟲**：
 - 搜尋與即時檢索類（6 隻）：`Googlebot`、`Bingbot`、`OAI-SearchBot`、`ChatGPT-User`、`PerplexityBot`、`Claude-SearchBot`
-- 模型訓練類（4 隻）：`GPTBot`、`ClaudeBot`、`Google-Extended`、`CCBot`
+- 模型訓練類（7 隻）：`GPTBot`、`ClaudeBot`、`Google-Extended`、`CCBot`、`Meta-ExternalAgent`、`Applebot-Extended`、`Bytespider`
 
 ---
 
@@ -90,7 +95,7 @@ snapshots/
 ## 觀測方法、版本演進與限制
 
 - 每個網站在觀測週期內以固定流程讀取一次首頁與 `/robots.txt`。判定僅依據 `robots.txt` 文字規則，不推論防火牆或伺服器端行為。
-- **版本演進不回補原則**：本期 `v2026.11` 採 `v1.0` 標準（觀測 10 隻爬蟲），為維持歷史時間點一致性，發布後不事後回補欄位。自下一期起升級至 `v1.1` 標準（新增 `Meta-ExternalAgent`、`Applebot-Extended`、`Bytespider`，共 13 隻），跨期比較僅針對兩期共同觀測之爬蟲計算。
+- **版本演進不回補原則**：歷史快照（如創刊號 `v2026.11`，採 `v1.0` 10 隻爬蟲）發布後不事後回補；舊批次收錄的網站於 `v1.1` 新增之 3 隻訓練爬蟲欄位，若 `robots_status` 為 `found` 則標為 `unknown`，若為 `not_found` 則依 RFC 9309 標為 `allowed`。跨期比較僅針對兩期共同觀測之爬蟲計算。
 - 網址一律選取企業本身官網（如金控官網、企業主網域），不選取純消費購物賣場或單一產品子站。
 
 ---
@@ -114,6 +119,6 @@ snapshots/
 
 資料以 [創用 CC 姓名標示 4.0（CC BY 4.0）](LICENSE) 授權，可自由轉載、改作與商業利用，引用時請註明出處：
 
-> Lens Matrix (2026). *AI Search Observatory*, v2026.11. https://github.com/lens-matrix/ai-search-observatory
+> Lens Matrix (2026). *AI Search Observatory*, v2026.12. https://github.com/lens-matrix/ai-search-observatory
 
 機器可讀引用格式見 [CITATION.cff](CITATION.cff)。

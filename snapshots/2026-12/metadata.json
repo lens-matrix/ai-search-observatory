@@ -1,0 +1,107 @@
+{
+  "dataset": "AI Search Observatory",
+  "release": "v2026.12",
+  "edition": "2026-12",
+  "collection_standard": "v1.1",
+  "generated_at": "2026-12-06T15:04:14.740Z",
+  "observed_from": "2026-11-29T00:18:24.758Z",
+  "observed_to": "2026-12-06T14:31:34.392Z",
+  "record_count": 150,
+  "population": "Taiwan 50 & Nasdaq-100 Index constituents (corporate websites)",
+  "fields": [
+    "domain",
+    "name",
+    "name_en",
+    "ticker",
+    "industry",
+    "industry_en",
+    "tags",
+    "observed_at",
+    "robots_status",
+    "fetch_method",
+    "crawlers",
+    "search_bots_blocked",
+    "training_bots_blocked",
+    "has_sitemap",
+    "has_llms_txt",
+    "has_structured_data",
+    "schema_types",
+    "has_same_as"
+  ],
+  "crawlers": [
+    {
+      "token": "Googlebot",
+      "purpose": "search"
+    },
+    {
+      "token": "Bingbot",
+      "purpose": "search"
+    },
+    {
+      "token": "OAI-SearchBot",
+      "purpose": "search"
+    },
+    {
+      "token": "ChatGPT-User",
+      "purpose": "search"
+    },
+    {
+      "token": "PerplexityBot",
+      "purpose": "search"
+    },
+    {
+      "token": "Claude-SearchBot",
+      "purpose": "search"
+    },
+    {
+      "token": "GPTBot",
+      "purpose": "training"
+    },
+    {
+      "token": "ClaudeBot",
+      "purpose": "training"
+    },
+    {
+      "token": "Google-Extended",
+      "purpose": "training"
+    },
+    {
+      "token": "CCBot",
+      "purpose": "training"
+    },
+    {
+      "token": "Meta-ExternalAgent",
+      "purpose": "training"
+    },
+    {
+      "token": "Applebot-Extended",
+      "purpose": "training"
+    },
+    {
+      "token": "Bytespider",
+      "purpose": "training"
+    }
+  ],
+  "summary": {
+    "robots_status": {
+      "found": 124,
+      "not_found": 24,
+      "unreadable": 2
+    },
+    "fetch_method": {
+      "direct": 100,
+      "rendered_proxy": 24,
+      "none": 26
+    },
+    "sites_blocking_any_search_bot": 4,
+    "sites_blocking_any_training_bot": 11,
+    "has_sitemap": 103,
+    "has_llms_txt": 28,
+    "has_structured_data": 72,
+    "has_same_as": 51
+  },
+  "license": "CC-BY-4.0",
+  "repository": "https://github.com/lens-matrix/ai-search-observatory",
+  "homepage": "https://www.lens-matrix.com/data",
+  "contact": "george@lens-matrix.com"
+}
