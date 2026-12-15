@@ -3,7 +3,7 @@ name: 資料更正／免費複測 Data correction / re-check
 about: 企業認為資料有誤，或已調整網站設定希望重新觀測 / Report an error or request a free re-check
 title: "[更正] <網域 domain>"
 labels: data-correction
-assignees: []
+assignees: [qorangetw]
 ---
 
 我們會在 7 個工作天內免費複測並回覆。不方便公開留言的話，也可以寄信到 george@lens-matrix.com。
